@@ -11,8 +11,6 @@ Markdown files are widely accepted as a standndard to create documentations acro
 - Easy conversion to PDF or HTML
 - Widely accepted and practiced by engineering community for documentation
 
----
-
 ## GitHub Flavored Markdown (GFM)
 
 When writing documentation intended for GitHub repositories, **GitHub Flavored Markdown (GFM)** should be treated as the **source of truth**.
@@ -43,7 +41,12 @@ To create a heading, ***add 1 to 6*** `#` symbols before your heading text. The 
 > \## A second-level heading  
 > \### A third-level heading
 
-[!NOTE] **GitHub** creates table of contents on using multiple headers in a file and the contents acts as the section navigation links.
+> [!NOTE]
+> **GitHub** creates table of contents on using multiple headers in a file and the contents acts as the section navigation links.
+
+### Horizontal Rule
+
+You can create a Horizontal Rule ***(section devider)*** by using `---` in a new line.
 
 ## Styling text
 
@@ -105,7 +108,7 @@ Go through the repository [Readme](/README.md) to learn about the covered topics
 
  You can use standard HTML anchor tags (<a name="unique-anchor-name"></a>) to create navigation anchor points for any location in the document. To avoid ambiguous references, use a unique naming scheme for anchor tags, such as adding a prefix to the name attribute value.
 
- [!NOTE]  
+ > [!NOTE]  
  Custom anchors will not be included in the document outline/Table of Contents.
 
  You can link to a custom anchor using the value of the name/id attribute you gave the anchor. The syntax is exactly the same as when you link to an anchor that is automatically generated for a heading.
@@ -201,19 +204,19 @@ You can add footnotes to your content by using this bracket syntax:
 To add an alert, use a special blockquote line specifying the alert type, followed by the alert information in a standard blockquote. Five types of alerts are available:
 
 > [!NOTE]
-> Useful information that users should know, even when skimming content.
+  Useful information that users should know, even when skimming content.
 
 > [!TIP]
-> Helpful advice for doing things better or more easily.
+  Helpful advice for doing things better or more easily.
 
 > [!IMPORTANT]
-> Key information users need to know to achieve their goal.
+  Key information users need to know to achieve their goal.
 
 > [!WARNING]
-> Urgent info that needs immediate user attention to avoid problems.
+  Urgent info that needs immediate user attention to avoid problems.
 
 > [!CAUTION]
-> Advises about risks or negative outcomes of certain actions.
+  Advises about risks or negative outcomes of certain actions.
 
 ### Hiding content with comments
 
@@ -229,8 +232,13 @@ Let's rename \*our-new-project\* to \*our-old-project\*.
 
 ### Definition List
 
-term
-: definition
+<dl>
+<dt>Term: </dt>
+<dd>Defination</dd>
+</dl>
+
+> [!NOTE]
+> Defination list is not natively suppoted by **GFM**. However, because GitHub allows the use of some HTML tags within Markdown, you can create them using raw HTML.
 
 ### Strikethrough
 
@@ -242,11 +250,11 @@ I need to highlight these ==very important words==.
 
 ### Subscript
 
-H~2~O
+H<sub>2</sub>O
 
 ### Superscript
 
-X^2^
+X<sup>2</sup>
 
 ### Recommended VS Code Extensions for Markdown
 
